@@ -1,0 +1,16 @@
+# SSH private keys
+keys/
+*.pem
+
+# Generated AWS resource state
+state/
+
+# Local configuration secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
